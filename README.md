@@ -32,7 +32,7 @@ Si desea utilizar todas las funciones, incluyendo el modo LAN y los motores loca
 | **Portable (.ZIP)** | [Descargar ZIP - MEGA](https://mega.nz/file/HC5T0BBC#0VM9L77hwi3dJeehp9m8FE0oO4jZxAcl4f7f3KxG_oo) | [GitHub Release](https://github.com/ElalChico/GM-3000/releases/download/v3.3.0/GM-3000-win32-x64-3.3.0.zip) | No requiere instalación. Descomprimir y ejecutar. Ideal para USB o pruebas rápidas. |
 | **Instalador (.EXE 64-bit)** | [Descargar Setup en MEGA](https://mega.nz/file/aboFnYwR#EVF04umK9lLPXgxFBki3dTO6qAeBHRNnS60T9IEIsfM) | [GitHub Release](https://github.com/ElalChico/GM-3000/releases/download/v3.3.0/GM-3000.Setup.exe) | Instalador tradicional para Windows. Integra accesos directos y configuraciones de sistema. |
 
-> **Descarga siempre actualizada (última versión):** [⬇️ GM-3000.Setup.exe](https://github.com/ElalChico/GM-3000/releases/latest/download/GM-3000.Setup.exe) · [⬇️ Portable .ZIP](https://github.com/ElalChico/GM-3000/releases/latest/download/GM-3000-win32-x64-3.3.0.zip) · [Página de releases](https://github.com/ElalChico/GM-3000/releases/latest)
+> **Descarga siempre actualizada (última versión):** [⬇️ GM-3000.Setup.exe](https://github.com/ElalChico/GM-3000/releases/latest/download/GM-3000.Setup.exe) · [⬇️ Portable .ZIP](https://github.com/ElalChico/GM-3000/releases/download/v3.3.0/GM-3000-win32-x64-3.3.0.zip) · [Página de releases](https://github.com/ElalChico/GM-3000/releases/latest)
 
 
 > **Nota:** Los archivos de la versión 3.3.0 están disponibles tanto en MEGA como en GitHub Releases.
