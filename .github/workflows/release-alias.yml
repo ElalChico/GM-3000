@@ -1,0 +1,51 @@
+name: GM-3000 release alias
+
+# Mantiene el alias estable del instalador de Windows.
+#
+# Este repositorio publica sus releases a mano (no hay CI que compile el
+# binario), asi que este workflow no construye nada: al publicarse una
+# release, descarga sus assets DESDE ESA MISMA release y los vuelve a subir
+# con un nombre estable (sin version).
+#
+# Resultado: el boton de descarga del README
+#   https://github.com/ElalChico/GM-3000/releases/latest/download/GM-3000.Setup.exe
+# apunta siempre a la ultima version y no puede romperse.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  alias:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar los assets de la release recien publicada
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          set -e
+          mkdir -p dist
+          asset=$(gh api "repos/${{ github.repository }}/releases/tags/$TAG" \
+            --jq '.assets[] | select(.name | test("\\.exe$")) | .name' | head -n 1)
+          if [ -z "$asset" ]; then
+            echo "La release $TAG no tiene assets que aliasear."
+            exit 0
+          fi
+          echo "Asset de origen: $asset"
+          gh release download "$TAG" --repo "${{ github.repository }}" \
+            --pattern "$asset" --dir dist
+
+      - name: Publicar el alias estable GM-3000.Setup.exe
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          set -e
+          src=$(ls dist/* | head -n 1)
+          cp "$src" "dist/GM-3000.Setup.exe"
+          gh release upload "$TAG" "dist/GM-3000.Setup.exe" \
+            --repo "${{ github.repository }}" --clobber
+          echo "Alias GM-3000.Setup.exe publicado en $TAG"
