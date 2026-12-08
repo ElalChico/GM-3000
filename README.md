@@ -34,6 +34,8 @@ Si desea utilizar todas las funciones, incluyendo el modo LAN y los motores loca
 
 > **Descarga siempre actualizada (última versión):** [⬇️ GM-3000.Setup.exe](https://github.com/ElalChico/GM-3000/releases/latest/download/GM-3000.Setup.exe) · [⬇️ Portable .ZIP](https://github.com/ElalChico/GM-3000/releases/download/v3.3.0/GM-3000-win32-x64-3.3.0.zip) · [Página de releases](https://github.com/ElalChico/GM-3000/releases/latest)
 
+> ℹ️ **Nombre estable del asset:** el instalador se publica siempre como `GM-3000.Setup.exe` (sin versión en el nombre). Si se renombra, el botón de descarga de arriba se rompería: mantén ese nombre exacto en cada release.
+
 
 > **Nota:** Los archivos de la versión 3.3.0 están disponibles tanto en MEGA como en GitHub Releases.
 
